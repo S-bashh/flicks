@@ -2,6 +2,8 @@
 
 FLICKS is a web-based platform built to make discovering and watching movies and television series easier. Users can explore available titles, browse movie and TV show collections, view information about individual titles, and stream content directly through the integrated video player.
 
+![FLICKS Homepage](screenshot_2.png)
+
 The platform uses the FrameX TV embed engine for video playback.
 
 ## Features
@@ -25,6 +27,8 @@ The project also provided an opportunity to explore the integration of third-par
 FLICKS is an independent project and is not affiliated with any movie production company, streaming service or content distributor.
 
 Video playback is facilitated through an embedded third-party service. FLICKS does not claim ownership of third-party video content.
+
+![FLICKS Homepage](screenshot_1.png)
 
 ## Project Status
 
