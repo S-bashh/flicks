@@ -1,0 +1,3 @@
+# Hourly maintenance: expired tokens, old IP data, cache cleanup, log rotation.
+# Edit with `crontab -e` as the web user (or in cPanel > Cron Jobs). Adjust the paths.
+0 * * * *  /usr/bin/php /var/www/cinemora/bin/cron.php >> /var/www/cinemora/storage/logs/cron.log 2>&1

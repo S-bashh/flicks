@@ -1,0 +1,1 @@
+<section class="wrap empty-page"><h1>Your session has expired</h1><p>For your security the form could not be submitted. Please go back, reload the page and try again.</p><a class="btn" href="<?= e(base_url()) ?>">Back to home</a></section>
