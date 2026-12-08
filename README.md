@@ -1,48 +1,38 @@
-# FLICKS
+**A movie and TV series discovery and streaming platform.**
 
-A movie and TV discovery platform built with PHP 8 and MySQL/MariaDB. Visitors browse paginated catalogues, watch trailers, and save titles to a watchlist. Movie and series pages include a disabled **Download** button marked "Coming Soon!". FLICKS stores metadata and does not host video files.
+FLICKS is a web-based platform built to make discovering and watching movies and television series easier. Users can explore available titles, browse movie and TV show collections, view information about individual titles, and stream content directly through the integrated video player.
 
-## Quick start (XAMPP)
+The platform uses the FrameX TV embed engine for video playback.
 
-1. Extract to `htdocs/cinemora/`, start Apache and MySQL.
-2. phpMyAdmin → Import `database/cinemora.sql` (it creates the `cinemora` database).
-3. Copy `.env.example` to `.env`; set `DB_USER`/`DB_PASS` if needed. Keep `APP_URL=http://localhost/cinemora/public`.
-4. Open <http://localhost/cinemora/public/> and create your account.
-5. Promote your account to Super Administrator by running the SQL in [`docs/INSTALL.md`](docs/INSTALL.md#sign-in-to-the-administration-area) in phpMyAdmin. The schema deliberately contains no shared default admin account.
+## Features
 
-Full steps and troubleshooting: [`docs/INSTALL.md`](docs/INSTALL.md).
+- **Movie Discovery:** Browse and explore available movies.
+- **TV Shows:** Discover television series and their available episodes.
+- **Title Information:** View details about individual movies and shows.
+- **Embedded Playback:** Watch content directly on the platform without leaving the website.
+- **Responsive Interface:** Designed to work across desktop and mobile devices.
+- **Content Browsing:** Explore the available catalogue through an organised interface.
 
 
-## What is included
+## Project Overview
 
-**Public site**: home with featured hero and configurable rows · paginated movie and TV catalogues · detail pages with trailer dialog, cast, seasons and episodes · genre pages · search with live suggestions and alternative-title matching · About and Contact · SEO (clean URLs, canonical, Open Graph, JSON-LD, XML sitemap, robots.txt) · responsive dark UI with a dedicated mobile tab bar. Privacy, terms, and content-removal pages are currently unpublished.
+FLICKS was developed as an independent web development project, with a focus on building a functional entertainment platform and gaining practical experience in web development, interface design, content integration and video playback implementation.
 
-**Accounts**: registration, login with throttling, password reset, email verification (when SMTP is set), watchlist, saved movies/shows, recently viewed, search history, settings, password change, account deletion.
+The project also provided an opportunity to explore the integration of third-party video services into a custom-built web platform.
 
-**Administration** (Super Administrator / Administrator / Content Manager): dashboard with system checks · movies, TV shows, seasons, episodes · poster/backdrop uploads · genres · TMDB import (automatically published; duplicates skipped) · users and roles with escalation guards · settings · homepage sections and hero · inbox for messages and removal requests · activity log.
+## Disclaimer
 
-**Engineering**: MVC with repositories and services · prepared statements everywhere · CSRF, CSP, session hardening, upload re-encoding · file or Redis cache and sessions · hourly maintenance job · environment-based configuration · tested on Apache (three layouts) and nginx + PHP-FPM.
+FLICKS is an independent project and is not affiliated with any movie production company, streaming service or content distributor.
 
-## Documentation
+Video playback is facilitated through an embedded third-party service. FLICKS does not claim ownership of third-party video content.
 
-| | |
-|---|---|
-| [`docs/INSTALL.md`](docs/INSTALL.md) | Requirements, XAMPP install, credentials, optional features, troubleshooting |
-| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Shared hosting and VPS deployment, production checklist, shared-hosting → VPS migration, scaling (with measured numbers and limits) |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Structure, request flow, permissions, security model, database, caching, decisions and limitations |
-| [`docs/TESTING.md`](docs/TESTING.md) | Automated tools, what was verified, what was **not**, manual checklist |
-| [`docs/PROGRESS.md`](docs/PROGRESS.md) | Build log by milestone |
-| `docs/deploy/` | nginx, Apache, cron and php.ini samples |
+## Project Status
 
-## Honest status
+**Active Development**
 
-Everything above was built and exercised on a real database and web servers (see `docs/TESTING.md`). Please read the list of things that were **not** verified before launch: in particular, nothing has been opened in a real browser or on a phone, TMDB was tested only against a mock, and the legal pages are templates that need professional review. "Scalable to millions of users" describes what the architecture allows with infrastructure upgrades, not a tested capacity.
+Features and improvements may be introduced as development continues.
 
-## Commands
 
-```
-php tests/run.php                       # unit checks
-tests/smoke.sh https://your-site        # post-deployment smoke test
-php bin/cron.php                        # maintenance (schedule hourly)
-./bin/build-assets.sh                   # rebuild minified CSS/JS (needs Node.js)
-```
+
+**FLICKS**  
+Built by [S-Bash](https://github.com/S-bashh).
