@@ -6,11 +6,11 @@ return [
     'url'   => rtrim((string) env('APP_URL', 'http://localhost/cinemora/public'), '/'),
     'key'   => env('APP_KEY', ''),
     'db' => [
-        'host' => env('DB_HOST', 'sql213.infinityfree.com'),
-        'port' => env('DB_PORT', '3306'),
-        'name' => env('DB_NAME', 'if0_43636228_cinemora'),
-        'user' => env('DB_USER', 'if0_43636228'),
-        'pass' => env('DB_PASS', 'basheeR2685'),
+        'host' => env('DB_HOST', ''),
+        'port' => env('DB_PORT', ''),
+        'name' => env('DB_NAME', ''),
+        'user' => env('DB_USER', ''),
+        'pass' => env('DB_PASS', ''),
     ],
     'mail' => [
         'host' => env('SMTP_HOST', ''),
